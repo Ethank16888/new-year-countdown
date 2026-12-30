@@ -1,0 +1,10 @@
+{
+  "name": "new-year-countdown",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "一个零依赖、可分享的新年倒计时页面",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
