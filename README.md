@@ -2,6 +2,14 @@
 
 一个零依赖、只有一个 HTML 文件的新年倒计时页面：深蓝夜空配暖金光晕、实时数字倒计时、零点烟花，还能把一句新年心愿塞进链接里发给朋友。
 
+## 在线打开
+
+已经发布到 GitHub Pages，直接把公网地址发给朋友就行：
+
+**<https://ethank16888.github.io/new-year-countdown/>**
+
+源码仓库：<https://github.com/EthanK16888/new-year-countdown>
+
 ![桌面端预览](preview-desktop.png)
 
 ![带心愿的分享页](preview-shared.png)
@@ -39,14 +47,11 @@ node server.mjs
 
 ## 怎么分享给不在同一 Wi-Fi 的朋友
 
-复制链接时用的是**当前打开页面的地址**。`localhost` 链接只在你自己电脑上有效，局域网 IP 只有同一 Wi-Fi 能打开。想让任何人都能看到，先把 `index.html` 放到一个公网 HTTPS 静态托管上：
+用上面的公网地址打开页面，填好心愿和署名，点「把心愿分享给朋友」。复制到的链接形如 `https://ethank16888.github.io/new-year-countdown/?wish=...&from=...`，发给朋友即可。对方打开就能看到你的话。
 
-1. 打开 <https://app.netlify.com/drop>（免费，可能需要注册登录）。
-2. 把 `index.html` 这一个文件拖进去，等它生成 `https://xxx.netlify.app` 链接。
-3. 用这个公网链接打开页面，填写心愿和署名，点「把心愿分享给朋友」。
-4. 复制到的链接形如 `https://xxx.netlify.app/?wish=...&from=...`，发给朋友即可。对方打开就能看到你的话。
+为什么不能直接发 `localhost` 或局域网 IP？复制链接时用的是**当前打开页面的地址**：`localhost` 只在你自己的电脑上有效，局域网 IP 只有同一 Wi-Fi 能打开，只有公网 HTTPS 地址才能发给任何人。
 
-其他静态托管也一样：GitHub Pages、Vercel、Cloudflare Pages，只要把 `index.html` 传上去，不需要构建。这个页面没有后端、没有数据库，不需要配置服务器。
+想更新线上页面：改完本地的 `index.html` 后，把新文件上传或提交到仓库的 `main` 分支。GitHub Pages 会自动重新构建，一两分钟后线上就是新版。这个页面没有后端、没有数据库、也不需要构建步骤。
 
 ## 已经做好了什么
 
